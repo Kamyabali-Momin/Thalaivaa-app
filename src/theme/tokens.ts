@@ -1,0 +1,35 @@
+import { thalaivaaBrand } from './brand';
+
+export const tokens = {
+  colors: {
+    brand: thalaivaaBrand.colors.primary,
+    brandDark: thalaivaaBrand.colors.primaryDark,
+    brandHero: thalaivaaBrand.colors.primaryDark,
+    brandLight: thalaivaaBrand.colors.primaryLight,
+    accent: thalaivaaBrand.colors.accent,
+    ink900: thalaivaaBrand.colors.foreground,
+    ink700: thalaivaaBrand.colors.ink700,
+    ink500: thalaivaaBrand.colors.ink500,
+    ink400: thalaivaaBrand.colors.ink400,
+    line: thalaivaaBrand.colors.border,
+    surface: thalaivaaBrand.colors.surface,
+    surfaceMuted: thalaivaaBrand.colors.surfaceMuted,
+    surfaceSunken: thalaivaaBrand.colors.surfaceSunken,
+    ratingHigh: thalaivaaBrand.colors.ratingHigh,
+    ratingMid: thalaivaaBrand.colors.ratingMid,
+    ratingLow: thalaivaaBrand.colors.ratingLow,
+    ratingPoor: thalaivaaBrand.colors.ratingPoor,
+    veg: thalaivaaBrand.colors.veg,
+    nonveg: thalaivaaBrand.colors.nonveg,
+    offer: thalaivaaBrand.colors.accent,
+    offerLight: thalaivaaBrand.colors.accentLight,
+    gold: thalaivaaBrand.colors.gold,
+  },
+  radii: {
+    card: 16,
+    chip: 10,
+    btn: 10,
+    sheet: 24,
+    badge: 6,
+  },
+} as const;
